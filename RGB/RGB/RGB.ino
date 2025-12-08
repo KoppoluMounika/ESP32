@@ -1,22 +1,11 @@
-void setup()
-{
-pinMode(25, OUTPUT);//PIN 27 CONNECTED TO RED LED
-pinMode(26, OUTPUT);//PIN 26 CONNECTED TO GREEN LED
-pinMode(27, OUTPUT);//PIN 27 CONNECTED TO BLUE LED
-
+void setup(){
+  pinMode(2, OUTPUT);//pin 2 is ouput it is conneted to inbuilt led
 }
-void loop()
-{
-    digitalWrite(25,HIGH);//RED LED ON
-    digitalWrite(26,LOW);
-    digitalWrite(27,LOW);
-    delay(2000);
-    digitalWrite(25,LOW);
-    digitalWrite(26,HIGH);//GREEN LED ON
-    digitalWrite(27,LOW);
-    delay(2000);
-    digitalWrite(25,LOW);
-    digitalWrite(26,LOW);
-    digitalWrite(27,HIGH);//BLUE LED ON
-    delay(2000);
+void loop() {
+ digitalWrite(2, HIGH);//led ON
+  delay(1000); // 
+  digitalWrite(2, LOW);//LED OFF
+  delay(1000);
+  digitalWrite(2, HIGH);LED ON
+  delay(1000);
 }
